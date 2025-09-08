@@ -1,0 +1,76 @@
+/*Estilos gerais para a página*/
+/*Reset Básico*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    line-height: 1;
+    font-family: sans-serif;
+}
+
+ol,ul{
+    list-style: none;
+}
+
+img,video{
+    max-width: 100%;
+    height: auto;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;/*Uma fonte um pouco mias elegante para as receitas*/
+    background-color: #f5f5f5; /*Um tom suave de fundo ao fundo*/
+    color: #333; /*Cor de texto escura parar boa legibilidade*/
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/*3. Estilizar card da receita*/
+
+.recipe-card{
+    width: 350px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+}
+
+
+.recipe-imagem{
+    width: 100%;
+   display: block;
+
+}
+
+.recipe-content{
+    padding: 25px;
+}
+
+.recipe-title{
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    margin-top: 0;
+    color: #27ae60;
+}
+
+.recipe-description{
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
